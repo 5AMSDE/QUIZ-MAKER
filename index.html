@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Quiz Maker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<header>
+    <h1>Online Quiz Maker</h1>
+
+    <nav>
+        <button onclick="showHome()">Home</button>
+        <button onclick="showCreate()">Create Quiz</button>
+        <button onclick="showQuizzes()">Take Quiz</button>
+        <button onclick="showLogin()">Login</button>
+    </nav>
+</header>
+
+
+<section id="home" class="page">
+
+<h2>Welcome to Quiz Maker Platform</h2>
+
+<p>
+Create your own quizzes and test your knowledge.
+</p>
+
+<button onclick="showCreate()">Create Quiz</button>
+<button onclick="showQuizzes()">Explore Quizzes</button>
+
+</section>
+
+
+
+<section id="login" class="page hidden">
+
+<h2>User Login</h2>
+
+<input id="username" placeholder="Username">
+
+<input id="password" type="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<h3>New User?</h3>
+
+<button onclick="register()">Register</button>
+
+</section>
+
+
+
+
+<section id="create" class="page hidden">
+
+<h2>Create New Quiz</h2>
+
+
+<input id="quizTitle" placeholder="Quiz Title">
+
+
+<div id="questionBox">
+
+<input class="question" placeholder="Question">
+
+<input class="option" placeholder="Option A">
+
+<input class="option" placeholder="Option B">
+
+<input class="option" placeholder="Option C">
+
+<input class="option" placeholder="Option D">
+
+
+<select class="answer">
+
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+
+</select>
+
+
+</div>
+
+
+<button onclick="addQuestion()">Add Question</button>
+
+<button onclick="saveQuiz()">Save Quiz</button>
+
+
+</section>
+
+
+
+
+<section id="list" class="page hidden">
+
+<h2>Available Quizzes</h2>
+
+<div id="quizList"></div>
+
+</section>
+
+
+
+
+<section id="take" class="page hidden">
+
+
+<h2 id="takeTitle"></h2>
+
+<div id="questionDisplay"></div>
+
+<button onclick="nextQuestion()">Next</button>
+
+
+</section>
+
+
+
+<section id="result" class="page hidden">
+
+
+<h2>Quiz Result</h2>
+
+<h1 id="score"></h1>
+
+<div id="answers"></div>
+
+
+</section>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
